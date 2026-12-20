@@ -12,5 +12,5 @@ This project features a centralized HubSpot dashboard for monitoring email campa
 Created a centralized reporting view that simplified email performance monitoring, reduced manual analysis, and supported campaign optimization.
 
 ## Dashboard Preview
-<img width="1036" height="780" alt="Email_Campaign_Performance_Overview" src="https://github.com/user-attachments/assets/7c94024d-33f6-4736-9715-2ae1f86e364b" />
-<img width="1035" height="844" alt="Campaign_Engagement_Breakdown" src="https://github.com/user-attachments/assets/0e99f33f-5fda-4dc6-a884-d55e2bedb260" />
+<img width="1036" height="780" alt="01_Email_Campaign_Overview" src="https://github.com/user-attachments/assets/dc7249d9-7ebb-44fc-95f6-7c70696dab21" />
+<img width="1035" height="844" alt="02_Email_Engagement_Breakdown" src="https://github.com/user-attachments/assets/5f7e258b-daa8-44fa-842e-83b2853a6215" />
